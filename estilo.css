@@ -922,6 +922,11 @@ button.boton-oro { font-family: var(--sans); }
 }
 .redes-pie__iconos a:hover, .redes-pie__iconos a:active { opacity: 1; }
 .redes-pie__iconos svg { width: 27px; height: 27px; stroke: #ffffff; fill: none; }
+/* Portátiles: igual que en la web principal (Carrd), más pequeños y más arriba */
+@media (max-width: 1500px) {
+	.redes-arriba { top: 12px; right: 18px; gap: 15px; }
+	.redes-arriba svg { width: 22px; height: 22px; }
+}
 @media (max-width: 1024px) {
 	.redes-arriba { display: none !important; }
 	.redes-pie { display: block; }
