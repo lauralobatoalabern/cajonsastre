@@ -874,7 +874,7 @@ button.boton-oro { font-family: var(--sans); }
 	to   { opacity: 1; transform: translateY(0); }
 }
 .redes-arriba {
-	position: fixed;
+	position: absolute;   /* arriba del todo: se va al bajar, no tapa el contenido */
 	top: 20px;
 	right: 24px;
 	z-index: 999999;
